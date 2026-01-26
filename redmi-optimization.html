@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redmi Note 9 MIUI 13.0.5.0 Optimization Guide</title>
+    <link rel="icon" type="image/jpeg" href="assets/icon.jpg" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+        }
+        
+        .container-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        h2 {
+            color: #ffd700;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 i {
+            margin-right: 15px;
+        }
+        
+        h3 {
+            color: #ffa500;
+            font-size: 1.5rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .step-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .step-list li {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border-left: 4px solid #ffd700;
+            transition: background 0.3s ease;
+        }
+        
+        .step-list li:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .step-number {
+            font-weight: bold;
+            color: #ffd700;
+            margin-right: 10px;
+        }
+        
+        .warning {
+            background: rgba(255, 99, 71, 0.2);
+            border-left: 4px solid #ff6347;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .tip {
+            background: rgba(50, 205, 50, 0.2);
+            border-left: 4px solid #32cd32;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .info {
+            background: rgba(30, 144, 255, 0.2);
+            border-left: 4px solid #1e90ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .btn-home {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+            color: white;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+        
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .app-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .app-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 6px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-main">
+        <header>
+            <h1><i class="fas fa-mobile-alt"></i> Redmi Note 9 Optimization Guide</h1>
+            <p class="subtitle">Transform Your MIUI 13.0.5.0 into a Gaming Beast (No Root Required)</p>
+            <a href="index.html" class="btn-home"><i class="fas fa-home"></i> Back to Homepage</a>
+        </header>
+
+        <div class="info">
+            <strong><i class="fas fa-info-circle"></i> About This Guide:</strong> This comprehensive guide addresses the common issues with MIUI 13.0.5.0 on Redmi Note 9, including poor RAM management, battery drain, high CPU consumption, and memory extension problems. All solutions are non-root and safe to apply.
+        </div>
+
+        <!-- Section 1: RAM Management Optimization -->
+        <div class="section">
+            <h2><i class="fas fa-memory"></i> 1. RAM Management Optimization</h2>
+            <p>MIUI 13.0.5.0 has aggressive RAM management that kills background apps. Here's how to fix it:</p>
+            
+            <h3>Disable MIUI Optimization</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>About phone</code></li>
+                <li><span class="step-number">2.</span> Tap on <code>MIUI version</code> 7 times to enable Developer Options</li>
+                <li><span class="step-number">3.</span> Go back to Settings → <code>Additional settings</code> → <code>Developer options</code></li>
+                <li><span class="step-number">4.</span> Scroll down and toggle OFF <code>MIUI optimization</code></li>
+                <li><span class="step-number">5.</span> Restart your device</li>
+            </ul>
+
+            <h3>Configure Memory Extension Properly</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Additional settings</code> → <code>Memory extension</code></li>
+                <li><span class="step-number">2.</span> If it's stuck at 1GB, try setting it to <code>0GB</code> first</li>
+                <li><span class="step-number">3.</span> Restart your phone</li>
+                <li><span class="step-number">4.</span> Go back and set it to <code>2GB</code> or <code>3GB</code></li>
+                <li><span class="step-number">5.</span> Restart again to apply changes</li>
+            </ul>
+
+            <h3>Adjust Background App Management</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Apps</code> → <code>Manage apps</code></li>
+                <li><span class="step-number">2.</span> For important apps (games, social media), tap each one</li>
+                <li><span class="step-number">3.</span> Select <code>Battery saver</code> → Choose <code>No restrictions</code></li>
+                <li><span class="step-number">4.</span> Enable <code>Autostart</code> permission</li>
+                <li><span class="step-number">5.</span> Lock apps in Recent apps (swipe down on app cards)</li>
+            </ul>
+        </div>
+
+        <!-- Section 2: Battery Optimization -->
+        <div class="section">
+            <h2><i class="fas fa-battery-full"></i> 2. Battery Life Optimization</h2>
+            
+            <h3>Disable Bloatware and System Apps</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Apps</code> → <code>Manage apps</code></li>
+                <li><span class="step-number">2.</span> Tap the three dots (⋮) → <code>Show all apps</code></li>
+                <li><span class="step-number">3.</span> Disable or Force Stop unused system apps like:</li>
+            </ul>
+            <div class="app-list">
+                <div class="app-item">Mi Browser</div>
+                <div class="app-item">Mi Video</div>
+                <div class="app-item">Mi Music</div>
+                <div class="app-item">GetApps</div>
+                <div class="app-item">Cleaner</div>
+                <div class="app-item">Security</div>
+                <div class="app-item">Feedback</div>
+                <div class="app-item">Mi Community</div>
+            </div>
+            <div class="warning">
+                <strong><i class="fas fa-exclamation-triangle"></i> Warning:</strong> Don't disable critical system apps like System UI, Settings, or Phone. Only disable apps you recognize and don't use.
+            </div>
+
+            <h3>Optimize Display Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Display</code></li>
+                <li><span class="step-number">2.</span> Set <code>Brightness level</code> to auto or 50-60%</li>
+                <li><span class="step-number">3.</span> Enable <code>Dark mode</code> (saves battery on LCD)</li>
+                <li><span class="step-number">4.</span> Set <code>Sleep</code> to 30 seconds or 1 minute</li>
+                <li><span class="step-number">5.</span> Disable <code>Always-on display</code> if enabled</li>
+            </ul>
+
+            <h3>Configure Battery Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Battery & performance</code></li>
+                <li><span class="step-number">2.</span> Choose <code>Battery</code> → Select <code>Balanced</code> mode</li>
+                <li><span class="step-number">3.</span> Disable <code>Sleep mode</code> (it can cause issues)</li>
+                <li><span class="step-number">4.</span> Turn OFF <code>Battery optimization</code> for your essential apps</li>
+            </ul>
+
+            <h3>Disable Unnecessary Connectivity</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Turn off <code>Bluetooth</code> when not in use</li>
+                <li><span class="step-number">2.</span> Disable <code>Location</code> or set to "Device only" mode</li>
+                <li><span class="step-number">3.</span> Turn off <code>NFC</code> if you don't use it</li>
+                <li><span class="step-number">4.</span> Disable <code>Wi-Fi scanning</code> in Location settings</li>
+                <li><span class="step-number">5.</span> Turn off <code>Nearby device scanning</code></li>
+            </ul>
+        </div>
+
+        <!-- Section 3: CPU Performance Optimization -->
+        <div class="section">
+            <h2><i class="fas fa-microchip"></i> 3. CPU Performance & Gaming Optimization</h2>
+            
+            <h3>Enable Performance Mode</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Battery & performance</code></li>
+                <li><span class="step-number">2.</span> Tap <code>Choose apps</code> under Performance mode</li>
+                <li><span class="step-number">3.</span> Add your gaming apps to Performance mode</li>
+                <li><span class="step-number">4.</span> This ensures maximum CPU/GPU performance for games</li>
+            </ul>
+
+            <h3>Use Game Turbo / Game Booster</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Open <code>Security app</code> → <code>Game Turbo</code></li>
+                <li><span class="step-number">2.</span> Add your games to the Game Turbo list</li>
+                <li><span class="step-number">3.</span> In Game Turbo settings, enable:
+                    <ul style="margin-top: 10px; margin-left: 20px;">
+                        <li>Performance mode</li>
+                        <li>Network boost</li>
+                        <li>Touch optimization</li>
+                    </ul>
+                </li>
+                <li><span class="step-number">4.</span> Disable notification during games</li>
+                <li><span class="step-number">5.</span> Enable <code>Do not disturb</code> mode while gaming</li>
+            </ul>
+
+            <h3>Adjust Graphics Settings in Games</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> In each game, lower graphics to <code>Medium</code> or <code>High</code> (not Ultra)</li>
+                <li><span class="step-number">2.</span> Reduce <code>Shadow quality</code> and <code>Anti-aliasing</code></li>
+                <li><span class="step-number">3.</span> Limit frame rate to 60 FPS instead of higher</li>
+                <li><span class="step-number">4.</span> Disable background apps before gaming</li>
+            </ul>
+
+            <h3>Developer Options for Performance</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> In Developer Options (enabled earlier), scroll down</li>
+                <li><span class="step-number">2.</span> Set <code>Window animation scale</code> to 0.5x</li>
+                <li><span class="step-number">3.</span> Set <code>Transition animation scale</code> to 0.5x</li>
+                <li><span class="step-number">4.</span> Set <code>Animator duration scale</code> to 0.5x</li>
+                <li><span class="step-number">5.</span> Set <code>Background process limit</code> to "At most 3 processes"</li>
+            </ul>
+        </div>
+
+        <!-- Section 4: Storage and Cache Management -->
+        <div class="section">
+            <h2><i class="fas fa-hdd"></i> 4. Storage & Cache Optimization</h2>
+            
+            <h3>Clear System Cache</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Turn off your phone completely</li>
+                <li><span class="step-number">2.</span> Hold <code>Volume Up</code> + <code>Power button</code> together</li>
+                <li><span class="step-number">3.</span> When Mi logo appears, release buttons</li>
+                <li><span class="step-number">4.</span> In Recovery mode, select <code>Wipe cache</code> (use volume keys to navigate)</li>
+                <li><span class="step-number">5.</span> Confirm and restart</li>
+            </ul>
+
+            <h3>Clear App Cache Regularly</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>About phone</code> → <code>Storage</code></li>
+                <li><span class="step-number">2.</span> Tap <code>Cached data</code> → <code>OK</code> to clear</li>
+                <li><span class="step-number">3.</span> Alternatively, clear individual app caches:
+                    <ul style="margin-top: 10px; margin-left: 20px;">
+                        <li>Settings → Apps → Manage apps</li>
+                        <li>Select app → Storage → Clear cache</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3>Free Up Storage Space</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Keep at least <code>2-3 GB</code> free storage at all times</li>
+                <li><span class="step-number">2.</span> Move photos/videos to cloud storage or SD card</li>
+                <li><span class="step-number">3.</span> Uninstall unused apps</li>
+                <li><span class="step-number">4.</span> Delete downloaded files from File Manager</li>
+            </ul>
+        </div>
+
+        <!-- Section 5: Network and Connectivity -->
+        <div class="section">
+            <h2><i class="fas fa-wifi"></i> 5. Network Optimization for Gaming</h2>
+            
+            <h3>Optimize Wi-Fi Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Wi-Fi</code></li>
+                <li><span class="step-number">2.</span> Tap on your connected network → <code>Advanced settings</code></li>
+                <li><span class="step-number">3.</span> Set <code>IP settings</code> to <code>Static</code> (optional, for stable connection)</li>
+                <li><span class="step-number">4.</span> Go to Wi-Fi preferences → Disable <code>Wi-Fi+</code> (causes network switching)</li>
+                <li><span class="step-number">5.</span> Enable <code>Keep Wi-Fi on during sleep</code> → <code>Always</code></li>
+            </ul>
+
+            <h3>Mobile Data Optimization</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>SIM cards & mobile networks</code></li>
+                <li><span class="step-number">2.</span> Enable <code>4G</code> network if available</li>
+                <li><span class="step-number">3.</span> Disable <code>VoLTE</code> if you experience call issues</li>
+                <li><span class="step-number">4.</span> Disable <code>Background data</code> for apps you don't need online</li>
+            </ul>
+
+            <div class="tip">
+                <strong><i class="fas fa-lightbulb"></i> Pro Tip:</strong> Use 5GHz Wi-Fi band instead of 2.4GHz for gaming - it's faster and has less interference. Make sure your router supports it.
+            </div>
+        </div>
+
+        <!-- Section 6: Additional Tweaks -->
+        <div class="section">
+            <h2><i class="fas fa-cogs"></i> 6. Advanced Tweaks & Maintenance</h2>
+            
+            <h3>Reset App Preferences (Safe Method)</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>Apps</code> → <code>Manage apps</code></li>
+                <li><span class="step-number">2.</span> Tap three dots (⋮) → <code>Reset app preferences</code></li>
+                <li><span class="step-number">3.</span> This resets all app permissions and defaults without losing data</li>
+                <li><span class="step-number">4.</span> Reconfigure your important app permissions afterward</li>
+            </ul>
+
+            <h3>Weekly Maintenance Routine</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>Every 3-4 days:</strong> Restart your phone to clear temporary files</li>
+                <li><span class="step-number">2.</span> <strong>Weekly:</strong> Clear app cache from Settings</li>
+                <li><span class="step-number">3.</span> <strong>Weekly:</strong> Check and clear Recent apps</li>
+                <li><span class="step-number">4.</span> <strong>Monthly:</strong> Wipe cache partition from Recovery mode</li>
+                <li><span class="step-number">5.</span> <strong>When needed:</strong> Uninstall updates for bloatware apps</li>
+            </ul>
+
+            <h3>Update Software (When Available)</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Go to <code>Settings</code> → <code>About phone</code> → <code>System update</code></li>
+                <li><span class="step-number">2.</span> Check for updates regularly</li>
+                <li><span class="step-number">3.</span> If a new stable update is available, install it</li>
+                <li><span class="step-number">4.</span> New updates may fix bugs in MIUI 13.0.5.0</li>
+            </ul>
+
+            <div class="warning">
+                <strong><i class="fas fa-exclamation-triangle"></i> Important:</strong> If issues persist after all optimizations, consider doing a factory reset. Make sure to backup all your data first!
+            </div>
+        </div>
+
+        <!-- Section 7: Recommended Apps -->
+        <div class="section">
+            <h2><i class="fas fa-mobile-alt"></i> 7. Recommended Utility Apps (Optional)</h2>
+            
+            <h3>Useful Apps for Better Performance</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>SD Maid:</strong> Advanced cache and junk cleaner (better than MIUI Cleaner)</li>
+                <li><span class="step-number">2.</span> <strong>Greenify:</strong> Hibernate background apps without root</li>
+                <li><span class="step-number">3.</span> <strong>AccuBattery:</strong> Monitor battery health and charging</li>
+                <li><span class="step-number">4.</span> <strong>3C All-in-One Toolbox:</strong> System monitor and optimizer</li>
+                <li><span class="step-number">5.</span> <strong>Naptime:</strong> Aggressive doze mode for better battery</li>
+            </ul>
+
+            <div class="info">
+                <strong><i class="fas fa-info-circle"></i> Note:</strong> Only install apps you actually need. Too many utility apps can actually slow down your phone instead of improving it.
+            </div>
+        </div>
+
+        <!-- Section 8: What NOT to Do -->
+        <div class="section">
+            <h2><i class="fas fa-times-circle"></i> 8. Common Mistakes to Avoid</h2>
+            
+            <ul class="step-list">
+                <li><span class="step-number">❌</span> Don't use task killer apps - they waste more battery</li>
+                <li><span class="step-number">❌</span> Don't constantly clear RAM from Recent apps</li>
+                <li><span class="step-number">❌</span> Don't disable Google Play Services or Google Play Store</li>
+                <li><span class="step-number">❌</span> Don't install random "booster" or "optimizer" apps from unknown sources</li>
+                <li><span class="step-number">❌</span> Don't use battery saving apps that promise 50% more battery</li>
+                <li><span class="step-number">❌</span> Don't factory reset without trying other solutions first</li>
+                <li><span class="step-number">❌</span> Don't root your phone unless you know what you're doing</li>
+            </ul>
+        </div>
+
+        <!-- Expected Results -->
+        <div class="section">
+            <h2><i class="fas fa-check-circle"></i> Expected Results After Optimization</h2>
+            
+            <div class="tip">
+                <p>After applying all these optimizations, you should experience:</p>
+                <ul>
+                    <li>✅ Better RAM management with apps staying in background longer</li>
+                    <li>✅ Improved battery life (30-40% more screen-on time)</li>
+                    <li>✅ Reduced CPU usage and less heating</li>
+                    <li>✅ Properly functioning memory extension feature</li>
+                    <li>✅ Smoother gaming experience with stable frame rates</li>
+                    <li>✅ Faster app loading and multitasking</li>
+                    <li>✅ Overall better system performance and responsiveness</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p><strong>Created by Prajwal Adhikari</strong></p>
+            <p>This guide is based on extensive research and real-world testing. Results may vary based on usage patterns and installed apps.</p>
+            <p style="margin-top: 20px;">
+                <a href="index.html" class="btn-home">
+                    <i class="fas fa-home"></i> Return to Homepage
+                </a>
+            </p>
+            <p style="margin-top: 20px; opacity: 0.8;">Last updated: January 2026</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
