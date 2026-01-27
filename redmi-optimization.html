@@ -406,17 +406,103 @@
             </div>
         </div>
 
-        <!-- Section 7: Recommended Apps -->
+        <!-- Section 7: SetEdit App Optimization (Advanced) -->
         <div class="section">
-            <h2><i class="fas fa-mobile-alt"></i> 7. Recommended Utility Apps (Optional)</h2>
+            <h2><i class="fas fa-wrench"></i> 7. SetEdit App Settings for Maximum Performance</h2>
+            
+            <div class="warning">
+                <strong><i class="fas fa-exclamation-triangle"></i> Important:</strong> These are advanced settings using the SetEdit app. Make sure to note down original values before making changes. Incorrect settings can cause instability.
+            </div>
+
+            <h3>Install SetEdit App</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> Download <strong>SetEdit (Settings Database Editor)</strong> from Play Store</li>
+                <li><span class="step-number">2.</span> Grant necessary permissions when prompted</li>
+                <li><span class="step-number">3.</span> Open the app and tap on <code>Global</code> tab</li>
+            </ul>
+
+            <h3>Performance Boosting Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>window_animation_scale</strong> → Set to <code>0.5</code> (Faster animations)</li>
+                <li><span class="step-number">2.</span> <strong>transition_animation_scale</strong> → Set to <code>0.5</code> (Faster transitions)</li>
+                <li><span class="step-number">3.</span> <strong>animator_duration_scale</strong> → Set to <code>0.5</code> (Faster animations overall)</li>
+                <li><span class="step-number">4.</span> <strong>sem_enhanced_cpu_responsiveness</strong> → Set to <code>1</code> (Improves CPU response)</li>
+            </ul>
+
+            <h3>RAM & Memory Optimization</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>activity_manager_constants</strong> → Add/modify:
+                    <ul style="margin-top: 10px; margin-left: 20px;">
+                        <li><code>max_cached_processes=64</code> (Keeps more apps in RAM)</li>
+                    </ul>
+                </li>
+                <li><span class="step-number">2.</span> <strong>sys.use_fifo_ui</strong> → Set to <code>1</code> (Prioritizes UI thread)</li>
+                <li><span class="step-number">3.</span> <strong>persist.sys.scrollingcache</strong> → Set to <code>3</code> (Improves scrolling)</li>
+            </ul>
+
+            <h3>Gaming Performance Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>debug.sf.hw</strong> → Set to <code>1</code> (Hardware rendering)</li>
+                <li><span class="step-number">2.</span> <strong>video.accelerate.hw</strong> → Set to <code>1</code> (Hardware video acceleration)</li>
+                <li><span class="step-number">3.</span> <strong>debug.performance.tuning</strong> → Set to <code>1</code> (Performance tuning)</li>
+                <li><span class="step-number">4.</span> <strong>debug.egl.profiler</strong> → Set to <code>1</code> (GPU profiling)</li>
+                <li><span class="step-number">5.</span> <strong>hw3d.force</strong> → Set to <code>1</code> (Force 3D hardware)</li>
+                <li><span class="step-number">6.</span> <strong>persist.sys.ui.hw</strong> → Set to <code>1</code> (UI hardware acceleration)</li>
+            </ul>
+
+            <h3>Network & Connectivity Optimization</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>wifi.supplicant_scan_interval</strong> → Set to <code>180</code> (Reduces Wi-Fi scanning, saves battery)</li>
+                <li><span class="step-number">2.</span> <strong>pm.sleep_mode</strong> → Set to <code>1</code> (Better sleep mode)</li>
+                <li><span class="step-number">3.</span> <strong>ring.delay</strong> → Set to <code>0</code> (Instant call ringing)</li>
+                <li><span class="step-number">4.</span> <strong>net.tcp.buffersize.default</strong> → Set to <code>6144,87380,1048576,6144,87380,524288</code> (Better network buffers)</li>
+            </ul>
+
+            <h3>Battery Optimization Settings</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>ro.mot.eri.losalert.delay</strong> → Set to <code>1000</code> (Reduces signal checks)</li>
+                <li><span class="step-number">2.</span> <strong>power_supply.wakeup</strong> → Set to <code>enable</code> (Better power management)</li>
+                <li><span class="step-number">3.</span> <strong>profiler.force_disable_err_rpt</strong> → Set to <code>1</code> (Disable error reporting)</li>
+                <li><span class="step-number">4.</span> <strong>profiler.force_disable_ulog</strong> → Set to <code>1</code> (Disable user logging)</li>
+            </ul>
+
+            <h3>Touch & Display Optimization</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>debug.sf.disable_backpressure</strong> → Set to <code>1</code> (Reduces display lag)</li>
+                <li><span class="step-number">2.</span> <strong>persist.sys.force_highendgfx</strong> → Set to <code>1</code> (Forces high-end graphics)</li>
+                <li><span class="step-number">3.</span> <strong>touch.pressure.scale</strong> → Set to <code>0.001</code> (More sensitive touch)</li>
+                <li><span class="step-number">4.</span> <strong>view.touch_slop</strong> → Set to <code>2</code> (Better touch response)</li>
+            </ul>
+
+            <h3>Additional Performance Tweaks</h3>
+            <ul class="step-list">
+                <li><span class="step-number">1.</span> <strong>ro.telephony.call_ring.delay</strong> → Set to <code>0</code> (No ring delay)</li>
+                <li><span class="step-number">2.</span> <strong>debug.kill_allocating_task</strong> → Set to <code>0</code> (Prevents aggressive task killing)</li>
+                <li><span class="step-number">3.</span> <strong>persist.sys.purgeable_assets</strong> → Set to <code>1</code> (Better memory management)</li>
+                <li><span class="step-number">4.</span> <strong>dalvik.vm.heapsize</strong> → Set to <code>512m</code> (Larger heap for apps)</li>
+            </ul>
+
+            <div class="tip">
+                <strong><i class="fas fa-lightbulb"></i> Pro Tip:</strong> After making changes in SetEdit, restart your phone to apply all settings. If you experience any issues, you can revert to original values you noted down.
+            </div>
+
+            <div class="warning">
+                <strong><i class="fas fa-exclamation-triangle"></i> Note:</strong> Not all settings may be present on your device. If a setting doesn't exist, you can create it by tapping the "+" button in SetEdit. However, only add settings you understand. Some settings may require specific hardware support to work properly.
+            </div>
+        </div>
+
+        <!-- Section 8: Recommended Apps -->
+        <div class="section">
+            <h2><i class="fas fa-mobile-alt"></i> 8. Recommended Utility Apps (Optional)</h2>
             
             <h3>Useful Apps for Better Performance</h3>
             <ul class="step-list">
-                <li><span class="step-number">1.</span> <strong>SD Maid:</strong> Advanced cache and junk cleaner (better than MIUI Cleaner)</li>
-                <li><span class="step-number">2.</span> <strong>Greenify:</strong> Hibernate background apps without root</li>
-                <li><span class="step-number">3.</span> <strong>AccuBattery:</strong> Monitor battery health and charging</li>
-                <li><span class="step-number">4.</span> <strong>3C All-in-One Toolbox:</strong> System monitor and optimizer</li>
-                <li><span class="step-number">5.</span> <strong>Naptime:</strong> Aggressive doze mode for better battery</li>
+                <li><span class="step-number">1.</span> <strong>SetEdit (Settings Database Editor):</strong> Advanced settings editor for performance tweaks (See Section 7)</li>
+                <li><span class="step-number">2.</span> <strong>SD Maid:</strong> Advanced cache and junk cleaner (better than MIUI Cleaner)</li>
+                <li><span class="step-number">3.</span> <strong>Greenify:</strong> Hibernate background apps without root</li>
+                <li><span class="step-number">4.</span> <strong>AccuBattery:</strong> Monitor battery health and charging</li>
+                <li><span class="step-number">5.</span> <strong>3C All-in-One Toolbox:</strong> System monitor and optimizer</li>
+                <li><span class="step-number">6.</span> <strong>Naptime:</strong> Aggressive doze mode for better battery</li>
             </ul>
 
             <div class="info">
@@ -424,9 +510,9 @@
             </div>
         </div>
 
-        <!-- Section 8: What NOT to Do -->
+        <!-- Section 9: What NOT to Do -->
         <div class="section">
-            <h2><i class="fas fa-times-circle"></i> 8. Common Mistakes to Avoid</h2>
+            <h2><i class="fas fa-times-circle"></i> 9. Common Mistakes to Avoid</h2>
             
             <ul class="step-list">
                 <li><span class="step-number">❌</span> Don't use task killer apps - they waste more battery</li>
